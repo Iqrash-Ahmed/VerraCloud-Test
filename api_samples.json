@@ -1,0 +1,53 @@
+{
+  "GET /orders": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "status": "created",
+      "amount": 100.0,
+      "created_at": "2025-10-10T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "status": "paid",
+      "amount": 250.0,
+      "created_at": "2025-10-10T12:05:00Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "status": "cancelled",
+      "amount": 50.0,
+      "created_at": "2025-10-11T09:10:00Z"
+    },
+    {
+      "id": 4,
+      "user_id": 999,
+      "status": "paid",
+      "amount": 75.0,
+      "created_at": "2025-10-11T11:20:00Z"
+    },
+    {
+      "id": 5,
+      "user_id": 3,
+      "status": "paid",
+      "amount": -20.0,
+      "created_at": "2025-10-12T14:00:00Z"
+    },
+    {
+      "id": 6,
+      "user_id": 3,
+      "status": "paid",
+      "amount": 120.0,
+      "created_at": "2025-10-12T15:00:00Z"
+    },
+    {
+      "id": 7,
+      "status": "created",
+      "amount": 60.0,
+      "created_at": "2025-10-12T16:00:00Z",
+      "discount": 5
+    }
+  ]
+}

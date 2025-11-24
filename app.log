@@ -1,0 +1,5 @@
+2025-10-12T14:00:01Z INFO request_id=abc123 path=/orders method=GET status=200
+2025-10-12T14:00:03Z WARN request_id=abc125 path=/orders/4 method=GET user_id_not_found=999
+2025-10-12T14:00:04Z ERROR request_id=abc126 path=/orders/5 method=GET err=validate_status amount=-20
+2025-10-12T14:00:06Z ERROR request_id=abc128 path=/orders/2 method=GET err=amount_mismatch expected=200 got=250
+2025-10-12T14:00:08Z WARN request_id=abc130 path=/orders method=GET note=found_extra_field name=discount
